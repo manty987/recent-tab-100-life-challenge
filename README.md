@@ -56,7 +56,7 @@ Impossible takes two presses so it can't be hit by accident.
 
 ## How it was made
 
-Most of the code was written with an AI assistant (Claude), from my design and with me testing every feature in the game. If something breaks, open an issue and I'll fix it.
+Most of the code was written with an AI assistant (Claude), from my design and with me testing every feature in the game. If something breaks, open an issue and I'll fix it. I know that mostly code made with AI is a gray area, but what makes this different is that i can show up and actively update the code when GD updates or when a ticket is made. 
 
 ## Stability
 
@@ -64,7 +64,7 @@ AI-written mods have a reputation for crashing, so here is exactly what is and i
 
 **Tested automatically:** all of the challenge logic (lives, skips, practice runs, coins, replays, Impossible, undo, saving and loading) lives in one file with no game code, `src/ChallengeRules.hpp`. 159 checks cover every rule and the edge cases around them, like dying at 1 life, skipping with 10 or fewer lives, a replay that collects one new coin, or a corrupted save. They run on every push and must pass.
 
-**Tested by hand:** the parts that touch the game (deaths, practice mode, coins, the HUD, the tracker, the Impossible animation) were played through on Windows with GD 2.2091 and Geode 6.1.0. They aren't covered by automatic tests, since that would need the game running.
+**Tested by hand:** the parts that touch the game (deaths, practice mode, coins, the HUD, the tracker, the Impossible animation) were played through on Windows with GD 2.2091 and Geode 6.1.0. They aren't covered by automatic tests.
 
 **Things the code does on purpose to avoid crashes and wrong counts:**
 

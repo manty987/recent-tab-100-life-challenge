@@ -68,3 +68,7 @@ build-*/
 # Local test binaries
 rules_test
 rules_test.exe
+
+# Raw screen recordings (GIFs in docs/images are made from these)
+*.mkv
+*.mp4

@@ -1,0 +1,72 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "manty.the-recent-tab-challenge-automation",
+	"name": "Recent Tab 100 Life Challenge",
+	"version": "v1.1.0",
+	"developer": "Manty",
+	"description": "Lives, skips, practice runs and coins for the Recent Tab 100 Life Challenge, with an on-screen HUD.",
+	"tags": [
+		"gameplay"
+	],
+	"settings": {
+		"hud-section": {
+			"type": "title",
+			"name": "HUD"
+		},
+		"show-hud": {
+			"type": "bool",
+			"name": "Show HUD",
+			"description": "Show the lives / skips / practice counter while playing and on the level page.",
+			"default": true
+		},
+		"hud-position": {
+			"type": "string",
+			"name": "HUD Position",
+			"description": "Which screen corner the in-game HUD sits in.",
+			"default": "Top Left",
+			"one-of": [
+				"Top Left",
+				"Top Right",
+				"Bottom Left",
+				"Bottom Right"
+			]
+		},
+		"hud-scale": {
+			"type": "float",
+			"name": "HUD Scale",
+			"default": 1.0,
+			"min": 0.5,
+			"max": 1.6,
+			"control": {
+				"slider": true,
+				"slider-step": 0.05,
+				"input": true
+			}
+		},
+		"hud-opacity": {
+			"type": "int",
+			"name": "HUD Opacity",
+			"description": "How see-through the HUD is while playing (255 = solid).",
+			"default": 220,
+			"min": 60,
+			"max": 255,
+			"control": {
+				"slider": true,
+				"slider-step": 5,
+				"input": true
+			}
+		},
+		"hud-fade-while-playing": {
+			"type": "bool",
+			"name": "Fade While Playing",
+			"description": "Dim the HUD during an attempt and light it back up when something changes (death, coin, reward).",
+			"default": true
+		}
+	}
+}

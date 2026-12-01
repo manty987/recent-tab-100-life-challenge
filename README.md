@@ -1,8 +1,7 @@
 ﻿# Recent Tab 100 Life Challenge
 
-<!-- after the first push, replace YOUR-NAME/YOUR-REPO in both badge links -->
-[![Rule tests](https://github.com/YOUR-NAME/YOUR-REPO/actions/workflows/tests.yml/badge.svg)](https://github.com/YOUR-NAME/YOUR-REPO/actions/workflows/tests.yml)
-[![Build](https://github.com/YOUR-NAME/YOUR-REPO/actions/workflows/multi-platform.yml/badge.svg)](https://github.com/YOUR-NAME/YOUR-REPO/actions/workflows/multi-platform.yml)
+[![Rule tests](https://github.com/manty987/recent-tab-100-life-challenge/actions/workflows/tests.yml/badge.svg)](https://github.com/manty987/recent-tab-100-life-challenge/actions/workflows/tests.yml)
+[![Build](https://github.com/manty987/recent-tab-100-life-challenge/actions/workflows/multi-platform.yml/badge.svg)](https://github.com/manty987/recent-tab-100-life-challenge/actions/workflows/multi-platform.yml)
 
 A Geode mod that keeps score for EVW's Recent Tab 100 Life Challenge, so nobody has to count lives by hand during a run.
 
